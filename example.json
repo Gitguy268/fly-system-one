@@ -1,0 +1,8 @@
+{
+  "state": "The parcel shipped yesterday. The customer requests a routine tracking update.",
+  "questions": {
+    "shipped": {"type": "noul", "instructions": "Has the parcel shipped?"},
+    "team": {"type": "choice", "instructions": "Which team handles this request?", "criteria": {"shipping": "Delivery and tracking", "billing": "Invoices and payments"}},
+    "urgency": {"type": "score", "instructions": "Rate the urgency.", "criteria": ["routine", "soon", "critical"]}
+  }
+}

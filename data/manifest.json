@@ -1,0 +1,41 @@
+{
+  "parent": "jaredpalmer/kev-0.8b@9a45d25eb2ab761841196625383fa1dff0e56c1e",
+  "inputs": {
+    "balanced/test": "e0bcfa3646edeb0279bd42a0b45e8e9764f35965e79eab7edda2fc8cdc123144",
+    "balanced/development": "b8c56c33f8a3ae6519b6ede7b2e4b162135e3a370d253b724de8db29b96463f1",
+    "breadth/development": "5b83405ad6621c3d96b423b992dcfae34868481ceeab77ae581ff40e54f2823c"
+  },
+  "files": {
+    "test": {
+      "sha256": "8049b1ebcf863fddabd086190085078a4f8ee6ecf3033b7e98d58d84fcc8be3f",
+      "questions": 1302,
+      "groups": 833,
+      "types": {
+        "score": 40,
+        "choice": 1182,
+        "noul": 80
+      }
+    },
+    "validation": {
+      "sha256": "db51b3bf6111515ea634ca9a7a23e0102b37189f1fb95e64345c3b5b7bcd3e02",
+      "questions": 855,
+      "groups": 530,
+      "types": {
+        "score": 6,
+        "choice": 565,
+        "noul": 284
+      }
+    },
+    "train": {
+      "sha256": "afd828e41aba75fd9d1f2345c44f95f0f0cc6317b7369f2d20b1530eb85f8971",
+      "questions": 3506,
+      "groups": 2218,
+      "types": {
+        "score": 34,
+        "choice": 2411,
+        "noul": 1061
+      }
+    }
+  },
+  "removed": {}
+}

@@ -1,0 +1,116 @@
+{
+  "origin": "local-cpu",
+  "seed": 817,
+  "epochs": 36,
+  "selected_epoch": 30,
+  "train_questions": 3506,
+  "parameters": 2576,
+  "temperature": 1.05,
+  "baseline_fitted_temperature": 0.9,
+  "validation": {
+    "fly_kev": {
+      "n": 855,
+      "accuracy": 0.6783625730994152,
+      "nll": 0.7200770218892034,
+      "brier": 0.3971743079847047
+    },
+    "kev": {
+      "n": 855,
+      "accuracy": 0.664327485380117,
+      "nll": 0.7685645998199606,
+      "brier": 0.4206326332712057
+    },
+    "temperature_only_kev": {
+      "n": 855,
+      "accuracy": 0.664327485380117,
+      "nll": 0.7671949400561072,
+      "brier": 0.42052079604091724
+    }
+  },
+  "test": {
+    "fly_kev": {
+      "n": 1302,
+      "accuracy": 0.7726574500768049,
+      "nll": 0.5422561008945614,
+      "brier": 0.3099951607742087
+    },
+    "kev": {
+      "n": 1302,
+      "accuracy": 0.7311827956989247,
+      "nll": 0.6467453351061213,
+      "brier": 0.3496928063027351
+    },
+    "temperature_only_kev": {
+      "n": 1302,
+      "accuracy": 0.7311827956989247,
+      "nll": 0.6391680310755687,
+      "brier": 0.3486920896026499
+    }
+  },
+  "test_by_type": {
+    "choice": {
+      "fly_kev": {
+        "n": 1182,
+        "accuracy": 0.7859560067681896,
+        "nll": 0.5212354494147271,
+        "brier": 0.2919330271152706
+      },
+      "kev": {
+        "n": 1182,
+        "accuracy": 0.7461928934010152,
+        "nll": 0.6348805572103249,
+        "brier": 0.3335744868603791
+      },
+      "temperature_only_kev": {
+        "n": 1182,
+        "accuracy": 0.7461928934010152,
+        "nll": 0.6263845436201728,
+        "brier": 0.3322539315442559
+      }
+    },
+    "noul": {
+      "fly_kev": {
+        "n": 80,
+        "accuracy": 0.725,
+        "nll": 0.6191310826689005,
+        "brier": 0.42815004885196684
+      },
+      "kev": {
+        "n": 80,
+        "accuracy": 0.675,
+        "nll": 0.6207119639962911,
+        "brier": 0.4303357208147645
+      },
+      "temperature_only_kev": {
+        "n": 80,
+        "accuracy": 0.675,
+        "nll": 0.6170884208753705,
+        "brier": 0.42733817249536515
+      }
+    },
+    "score": {
+      "fly_kev": {
+        "n": 40,
+        "accuracy": 0.475,
+        "nll": 1.0096664004027844,
+        "brier": 0.6074214367195964
+      },
+      "kev": {
+        "n": 40,
+        "accuracy": 0.4,
+        "nll": 1.0494162641465663,
+        "brier": 0.6647033168002963
+      },
+      "temperature_only_kev": {
+        "n": 40,
+        "accuracy": 0.4,
+        "nll": 1.0610793057829142,
+        "brier": 0.6771474944427609
+      }
+    }
+  },
+  "torch_version": "2.15.0",
+  "circuit_sha256": "2424c9dd2e44534e600aeda1a9058039b1f22a4bd983284a27adc10b22130719",
+  "data_manifest_sha256": "43efeca988760a2d830c6816c697e5fc98a37e18cd4e6270af66200d2393ff10",
+  "checkpoint_sha256": "cf3cb6dde6d2f9cc71af128bbb32ed919f67b1ebf2d10f9d54998b203b381793"
+}
