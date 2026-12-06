@@ -17,7 +17,8 @@ This bundle runs a frozen Kev-0.8B encoder and pointer head, followed by a learn
 The trained weights are on [Hugging Face](https://huggingface.co/Lucasgitguy-co/Fly-Kev-System-One), with [GGUF](https://huggingface.co/Lucasgitguy-co/Fly-Kev-System-One-GGUF) and [MLX](https://huggingface.co/Lucasgitguy-co/Fly-Kev-System-One-MLX) versions. To put them where the code expects them, run this from the project folder (`pip install huggingface_hub` gives you `hf`):
 
 ```sh
-hf download Lucasgitguy-co/Fly-Kev-System-One --include "bundle/parent/*" --include "runs/*" --local-dir .
+hf download Lucasgitguy-co/Fly-Kev-System-One --include "runs/*" --local-dir .
+hf download jaredpalmer/kev-0.8b --revision 9a45d25eb2ab761841196625383fa1dff0e56c1e --local-dir bundle/parent
 hf download Qwen/Qwen3.5-0.8B-Base --revision dc7cdfe2ee4154fa7e30f5b51ca41bfa40174e68 --local-dir bundle/base
 ```
 
