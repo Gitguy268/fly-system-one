@@ -1,4 +1,4 @@
 torch==2.15.0
-transformers==5.23.0
+transformers==5.25.1
 peft==0.21.3
 pydantic>=2.9,<3
